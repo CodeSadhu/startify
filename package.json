@@ -18,6 +18,7 @@
     "onCommand:extension.initiate"
   ],
   "publisher": "CodeSadhu",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "./extension.js",
   "contributes": {
     "commands": [

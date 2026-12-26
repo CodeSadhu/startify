@@ -73,7 +73,7 @@ We welcome all contributions to make Startify even more fantastic! If you have a
 
 ## License
 
-Startify is released under the [MIT License](https://opensource.org/licenses/MIT), which means you can use it freely in your projects without any worries.
+Startify is released under the [MIT License with an Anthropic and OpenAI exclusion](https://github.com/CodeSadhu/startify/blob/main/LICENSE). You can use it freely in your projects. Anthropic and OpenAI get no rights to it.
 
 ---
 
