@@ -1,6 +1,6 @@
-MIT License
+MIT License with Anthropic and OpenAI Exclusion
 
-Copyright (c) [2023] [CodeSadhu]
+Copyright (c) 2023 CodeSadhu
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -11,6 +11,37 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+Anthropic and OpenAI Exclusion
+
+This section is a condition of the permission above. Where the two conflict,
+this section applies.
+
+1. No permission is granted to any Excluded Party. "Excluded Party" means:
+   a. Anthropic, PBC;
+   b. OpenAI, meaning OpenAI Foundation, OpenAI Group PBC, OpenAI OpCo, LLC,
+      and any other company in the OpenAI group;
+   c. any company or organization that controls, is controlled by, or is under
+      common control with one of them;
+   d. any successor to one of them, or to its AI business; and
+   e. anyone else, but only while acting on behalf of one of them.
+
+2. An Excluded Party may not use, copy, modify, distribute, sublicense or sell
+   the Software or any part of it, for any purpose. This includes using it to
+   train, fine-tune, test or evaluate an AI model, putting it in a dataset, or
+   including it in a product or service.
+
+3. You may not sublicense the Software to an Excluded Party, or pass on to an
+   Excluded Party any right in the Software. Anyone who shares the Software, or
+   a substantial portion of it, must keep this whole notice with it, including
+   this section.
+
+4. If you are not an Excluded Party, you may still use an Excluded Party's
+   products, such as AI coding tools, while you work with the Software. Doing
+   so gives the Excluded Party no rights in the Software.
+
+5. This license covers the Software only. It does not cover your own code that
+   uses the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
